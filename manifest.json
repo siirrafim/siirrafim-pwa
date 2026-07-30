@@ -1,0 +1,13 @@
+{
+  "name": "Şiir Rafım",
+  "short_name": "Şiir Rafım",
+  "start_url": "https://www.siirrafim.art/",
+  "scope": "https://www.siirrafim.art/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6b3fa0",
+  "icons": [
+    { "src": "https://siirrafim-KULLANICI-ADIN.github.io/siirrafim-pwa/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "https://siirrafim-KULLANICI-ADIN.github.io/siirrafim-pwa/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
